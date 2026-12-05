@@ -28,3 +28,11 @@ diskscan [PATH] [--top 20] [--depth 3] [--min-size 100MB] [--json out.json]
 - `--json`: also write the full report as JSON, so two scans can be compared later
 
 Always test with a release build: a debug build scans much slower.
+
+## Without Rust
+
+Download `diskscan.exe` from the latest release (https://github.com/jjmss/diskscan/releases) and run it from PowerShell:
+
+```powershell
+.\diskscan.exe C:\
+```
